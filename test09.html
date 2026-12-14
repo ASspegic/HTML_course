@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Character card</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css" />
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+            background: #fff;
+            margin: 20px;
+        }
+
+        /* card: horizontal flex (left column + right column) */
+        .card {
+            display: flex;
+            flex-direction: row;
+            width: 720px;
+            padding: 24px;
+            gap: 24px;
+            background: #eee;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, .35);
+        }
+
+        /* left column: vertical flex (image, title, subtitle) */
+        .left {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            flex-shrink: 0;
+        }
+
+        .avatar {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            overflow: hidden;
+            box-shadow: 0 0 6px 3px #9fe3f2;
+            /* placeholder; replace with <img src="..." style="height:100%"> */
+            background: radial-gradient(circle at 35% 30%, #ffd9a0 0, #f2733a 35%, #c7401f 60%, #4a6fa5 100%);
+        }
+        .avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .title {
+            margin-top: 12px;
+            font-size: 28px;
+            font-weight: bold;
+            color: #0b3d6b;
+            line-height: 1.1;
+        }
+        .subtitle {
+            font-size: 12px;
+            margin-top: 4px;
+        }
+
+        /* right column: vertical flex (poem, stats) */
+        .right {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            flex-grow: 1;
+        }
+
+        .poem {
+            text-align: center;
+            font-style: italic;
+            font-size: 13px;
+            line-height: 1.45;
+            margin: 0;
+        }
+
+        /* stats: horizontal flex (names | numbers) */
+        .stats {
+            display: flex;
+            flex-direction: row;
+            font-size: 13px;
+            line-height: 1.35;
+            margin-top: 14px;
+        }
+        .stats-names {
+            display: flex;
+            flex-direction: column;
+            margin-right: 18px;
+        }
+        .stats-values {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+
+    <div class="left">
+        <div class="avatar">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzmSGGaxVxWtTK9p3iGTFqLKwv9IC-2wpuBcMKnWGR4g&s=10" alt="Character">
+        </div>
+        <div class="title">graduation</div>
+        <div class="subtitle">album</div>
+    </div>
+
+    <div class="right">
+        <p class="poem">
+            I had a dream I could buy my way to Heaven.<br>
+            When I awoke, I spent that on a necklace<br>
+            I told God I'd be back in a second<br>
+            Man, it's so hard not to act recklessl<br>
+            To whom much is given, much is tested <br>
+            Get arrested, guess until he get the message <br>
+            I feel the pressure, under more scrutiny <br>
+            And what I do? Act more stupidly <br>
+        </p>
+
+        <div class="stats">
+            <div class="stats-names">
+                <span>Харизма</span>
+                <span>Интеллект</span>
+                <span>Сила</span>
+                <span>Ловкость</span>
+            </div>
+            <div class="stats-values">
+                <span>9</span>
+                <span>8</span>
+                <span><i class="fas fa-cog fa-spin"></i></span>
+                <span>10</span>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

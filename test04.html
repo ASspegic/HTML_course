@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<div class="paragraph1">
+    One <span class="adjective">warm</span> evening in <span style="display: inline-block; padding: 8px; background: red;">Paris</span>,
+    near the <span style="display: inline-block; padding: 8px; background: linear-gradient(90deg, #00c6ff, white);border: 2px solid navy ;">Eiffel Tower</span>,
+    two <span class="adjective">curious</span> travellers met. The first, a <span style="background: yellow;">tall</span>,
+    <span class="adjective">cheerful</span> student named <span style="display: inline-block; padding: 8px; background: linear-gradient(80deg, magenta, yellow); border: 2px solid purple;">Anna Brown</span>,
+    carried a <span class="adjective">small red</span> umbrella and an <span class="adjective">enormous leather</span> backpack.
+    The second, a <span class="adjective">quiet</span>, <span class="adjective">elderly</span> photographer called
+    <span style="display: inline-block; padding: 8px; background: white;">Pierre Dubois</span>, wore a <span class="adjective">shabby grey</span> coat
+    and an <span class="adjective">old brown</span> hat.
+
+
+</div>
+<br>
+<div class="paragraph2">
+    <span style="display: inline-block; padding: 6px; background: linear-gradient(80deg, magenta, yellow); border: 2px solid purple;">Anna</span> was a
+    <span class="adjective">talented</span> painter from <span style="display: inline-block; padding: 8px; background: red;">London</span>, and
+    <span style="display: inline-block; padding: 8px; background: white;">Pierre</span> was a <span class="adjective">famous</span> photographer
+    who had photographed many <span class="adjective">beautiful</span> cities. They sat on a <span class="adjective">wooden</span> bench
+    and shared a <span class="adjective">delicious chocolate</span> cake.
+</div>
+<br>
+<div class="paragraph3">
+    Soon the <span class="adjective">gentle</span> rain stopped, and the <span class="adjective">golden</span> sun appeared above the
+    <span style="display: inline-block; padding: 8px; background: linear-gradient(90deg, #00c6ff, white);">Seine</span>.
+    The <span class="adjective">happy</span> friends walked along the <span class="adjective">long quiet</span> river
+    and decided to visit the <span style="display: inline-block; padding: 8px; background: rgb(189, 87, 244); border: 2px solid purple ;">Louvre</span> together.
+</div>
+
+    <style>
+    .adjective {
+        background: yellowgreen;
+        border: 2px dashed black;
+        display: inline-block;
+        margin: 2px;
+        padding: 0 4px;
+        border-radius: 8px; 
+        box-shadow: 0 0 8px grey;
+        transition: all 0.3s;
+        
+    }
+    .bordered {
+        border: 2px dashed black;
+        display: inline-block; 
+        margin: 2px; 
+        padding: 0 4px;
+        border-radius: 8px;
+        box-shadow: 0 0 8px grey;
+   
+    
+    }
+    .adjective:hover{
+        background: skyblue;
+        cursor: pointer;
+        border-width: 4px;
+        padding: 6px;
+        box-shadow: 0 0 30px white;
+
+    }
+    .paragraph1{
+        background: rgb(243, 243, 11);
+        text-align: center; 
+        font-weight: padding 8px 16px; 
+        border: 2px solid crimson;
+    }
+    .paragraph2{
+        text-align: right; 
+        width: 500px; 
+        background: linear-gradient(90deg, rgb(143, 236, 143), rgb(240, 153, 168)); 
+        padding: 8px 16px; 
+        border: 4px solid blue;
+    }
+    .paragraph3{
+        text-align: left; 
+        width: 50%; 
+        background: linear-gradient(50deg, white, #ffaaee); 
+        padding: 8px 16px; 
+        border: 3px solid rgb(241, 61, 193);
+    }
+    .paragraph1 .adjective{
+        background: white;
+    }
+    .paragraph1:hover .adjective{
+        background: red;
+    }
+    .paragraph1:hover .adjective:hover {
+    background: yellow;
+}
+.paragraph1.bordered{
+    margin: 16px 0;
+    border-width: 6px;
+}
+
+</style>
+</p>
+</body>
+</html> 
